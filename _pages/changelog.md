@@ -9,12 +9,19 @@ include_in_header: true
 ### `Latest`
 ---
 
+# **v1.3.0**
+- Filter emotions by category with new quick-filter buttons
+- Smarter emotion search: finds matches from everyday words, synonyms, and typos
+
+---
+
 # **v1.2.1**
 - Fixed an issue where the emotion section in preview wasn't displaying correctly
 
 ---
 
 # **v1.2.0**
+- Progress bar in the Reframe flow so you can see how far along you are
 - Share a single entry as plain text from the share button
 - Export all entries to CSV; Backup and Data are now separate sections in Settings
 - Refreshed welcome screen
