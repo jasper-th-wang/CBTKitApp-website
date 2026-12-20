@@ -9,6 +9,11 @@ include_in_header: true
 ### `Latest`
 ---
 
+# **v1.4.0**
+- Redesigned welcome experience with animated thought bubbles and gentle haptics
+
+---
+
 # **v1.3.0**
 - Filter emotions by category with new quick-filter buttons
 - Smarter emotion search: finds matches from everyday words, synonyms, and typos
