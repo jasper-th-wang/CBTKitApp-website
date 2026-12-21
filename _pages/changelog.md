@@ -9,6 +9,11 @@ include_in_header: true
 ### `Latest`
 ---
 
+# **v1.5.0**
+- New illustrations for the tips on each step of the Reframe flow
+
+---
+
 # **v1.4.0**
 - Redesigned welcome experience with animated thought bubbles and gentle haptics
 
