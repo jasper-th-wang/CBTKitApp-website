@@ -9,6 +9,14 @@ include_in_header: true
 ### `Latest`
 ---
 
+# **v1.6.0**
+- Add your own custom emotions when the one you're feeling isn't in the list
+- Searching emotions now looks across all categories instead of just the selected one
+- New animated launch screen
+- Smoother animations and typo fixes
+
+---
+
 # **v1.5.0**
 - New illustrations for the tips on each step of the Reframe flow
 
