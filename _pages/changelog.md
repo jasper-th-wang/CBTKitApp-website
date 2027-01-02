@@ -11,6 +11,7 @@ include_in_header: true
 
 # **v1.6.0**
 - Add your own custom emotions when the one you're feeling isn't in the list
+- Add your own custom distortions when none of the built-in ones fit
 - Searching emotions now looks across all categories instead of just the selected one
 - New animated launch screen
 - Smoother animations and typo fixes
